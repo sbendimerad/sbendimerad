@@ -1,6 +1,6 @@
 ## Hi, I'm Sabrine 👋
 
-Applied mathematics engineer. I take AI from R&D to production.
+Applied mathematics engineer. I take AI from R&D to production, i made a move 2 years ago to work on brain imaging.
 
 10 years taking ML from R&D to production at EDF and SAUR, then the move to brain imaging: today I work at CEA on multimodal brain imaging (fMRI, MEG, structural MRI), decoding motor intention from 7T fMRI in stroke.
 
@@ -20,12 +20,13 @@ Applied mathematics engineer. I take AI from R&D to production.
 
 ### Start here
 
-🌐 [Website & free courses](https://sbendimerad.github.io/) 
-
-📄 [Master's thesis: improved multifractal analysis of brain oscillations in MEG](https://github.com/sbendimerad/mfa-internship/blob/main/report/Bendimerad_2025_MSc_thesis_multifractal_MEG.pdf)
-📘 [fMRI analysis with Nilearn](https://sbendimerad.github.io/fmri-firstsecondlevel-glm-nilearn-book/intro.html) · [Multifractal analysis with pymultifracs](https://sbendimerad.github.io/pymultifracs-book/intro.html)
-✍️ [Articles on Towards Data Science](https://towardsdatascience.com/author/sabrine.bendimerad1/)
-💼 [LinkedIn](https://www.linkedin.com/in/sabrine-bendimerad-43570b107/) · 📝 [Medium](https://medium.com/@sabrine.bendimerad1)
+- 🌐 [Website & free courses](https://sbendimerad.github.io/)
+- 📄 [Master's thesis: improved multifractal analysis of brain oscillations in MEG](https://github.com/sbendimerad/mfa-internship/blob/main/report/Bendimerad_2025_MSc_thesis_multifractal_MEG.pdf)
+- 📘 [fMRI analysis with Nilearn](https://sbendimerad.github.io/fmri-firstsecondlevel-glm-nilearn-book/intro.html)
+- 📘 [Multifractal analysis with pymultifracs](https://sbendimerad.github.io/pymultifracs-book/intro.html)
+- ✍️ [Articles on Towards Data Science](https://towardsdatascience.com/author/sabrine.bendimerad1/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/sabrine-bendimerad-43570b107/)
+- 📝 [Medium](https://medium.com/@sabrine.bendimerad1)
 
 Google Women Techmakers Ambassador · Former President of Descodeuses · Arabic, French, English
 
