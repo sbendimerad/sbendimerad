@@ -1,35 +1,31 @@
-# Hi, I'm Sabrine 👋
+## Hi, I'm Sabrine 👋
 
-Machine learning engineer and researcher. I work in the gap between R&D and production:
-taking models out of the notebook and making them run in the real world.
+Applied mathematics engineer. I take AI from R&D to production.
 
-Applied mathematics engineer, 10 years taking ML to production (EDF, where
-I was tech lead; SAUR), and a patent on leak prediction. Today I'm a research engineer at CEA,
-working on multimodal brain imaging (MEG, fMRI, structural MRI): rigorous enough for research,
-robust enough for a product.
+10 years taking ML from R&D to production at EDF and SAUR, then the move to brain imaging: today I work at CEA on multimodal brain imaging (fMRI, MEG, structural MRI), decoding motor intention from 7T fMRI in stroke.
 
-**Shipped to production**
-- Power plant classification (EDF) on the Iberian electricity market: started as the EDF Group
-  Data Science Challenge (🏆 2nd prize out of 63 teams), then put into production
-- AIOps (EDF): anomaly detection on servers (Isolation Forest, autoencoders) and CPU overload
-  forecasting (Prophet, LSTM); I led the design and deployment
-- Leak prediction for water networks (SAUR) from geospatial and satellite data: industrialised and patented
-- Web tracking data pipeline (EDF): migration from Comscore to Google Analytics,
-  migrated to Google Cloud, industrialised
+### Shipped to production
 
-**What I work on now**
-- **Signals & brain imaging**: multifractal analysis of MEG, [GPU multivariate VMD in PyTorch](https://github.com/sbendimerad/mvmd-torch), fMRI connectivity
-- **MLOps**: Docker, MLflow, FastAPI, cloud deployment
-- **Teaching**: 500+ people trained; free courses in Python, Math for AI and Machine Learning
-- **Writing**: Towards Data Science, on ML in production, responsible AI and AI for health
+- **Leak prediction for water networks (SAUR):** developed the model behind a patented leak-prediction algorithm, from network, geospatial and satellite data. In operations, 50 leak-detection technicians use it; time to locate a leak went from 48 h to 2 h.
+- **Web-analytics migration (EDF), tech lead:** moved web tracking from Comscore to Google Analytics and BigQuery, with a hybrid cloud / on-premises Hadoop pipeline. Fully automated, data at D+1, used by around 1,000 advisers.
+- **AIOps (EDF):** real-time anomaly detection on server telemetry (Isolation Forest, autoencoders), running every 5 minutes on about 20 critical applications of a 55,000-server estate.
+- **EDF Group Data Science Challenge 2021, 2nd place out of 63 teams:** identified which power plant was behind each anonymous bid on the Iberian electricity market (58 imbalanced classes).
 
-**Start here**
-- 🌐 [Website & free courses](https://sbendimerad.github.io)
-<!-- - 🚀 [Deploying ML Models: free course](https://github.com/sbendimerad/Deploying-ML-Models-in-Production-Course) -->
-- 📄 [Master's thesis: multifractal analysis of MEG brain oscillations](https://github.com/sbendimerad/mfa-internship/blob/main/report/Bendimerad_2025_MSc_thesis_multifractal_MEG.pdf)
-- 📘 [fMRI analysis with Nilearn](https://sbendimerad.github.io/fmri-firstsecondlevel-glm-nilearn-book/) · [Multifractal analysis with pymultifracs](https://sbendimerad.github.io/pymultifracs-book/)
-- ✍️ [Articles on Towards Data Science](https://towardsdatascience.com/author/sabrine.bendimerad1/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/sabrine-bendimerad-43570b107/) · 📝 [Medium](https://medium.com/@sabrine.bendimerad1)
+### What I work on now
 
-Google Women Techmakers Ambassador · President of Descodeuses · Arabic, French, English
-Reach me on [LinkedIn](https://www.linkedin.com/in/sabrine-bendimerad-43570b107/) for training, talks, or an AI project that needs to leave the lab.
+- **Brain imaging:** motor-intention decoding from 7T fMRI, multifractal analysis of MEG, GPU multivariate VMD in PyTorch, fMRI connectivity
+- **MLOps:** Docker, MLflow, FastAPI, cloud deployment
+- **Teaching:** 500+ people trained; free courses in Python, Math for AI and Machine Learning
+- **Writing:** technical articles on Towards Data Science (200,000+ views) and Medium, on ML in production, responsible AI and AI for health
+
+### Start here
+
+🌐 [Website & free courses](https://sbendimerad.github.io/)
+📄 [Master's thesis: improved multifractal analysis of brain oscillations in MEG](https://github.com/sbendimerad/mfa-internship/blob/main/report/Bendimerad_2025_MSc_thesis_multifractal_MEG.pdf)
+📘 [fMRI analysis with Nilearn](https://sbendimerad.github.io/fmri-firstsecondlevel-glm-nilearn-book/intro.html) · [Multifractal analysis with pymultifracs](https://sbendimerad.github.io/pymultifracs-book/intro.html)
+✍️ [Articles on Towards Data Science](https://towardsdatascience.com/author/sabrine.bendimerad1/)
+💼 [LinkedIn](https://www.linkedin.com/in/sabrine-bendimerad-43570b107/) · 📝 [Medium](https://medium.com/@sabrine.bendimerad1)
+
+Google Women Techmakers Ambassador · Former President of Descodeuses · Arabic, French, English
+
+Reach me on LinkedIn for training, talks, or an AI project that needs to leave the lab.
