@@ -20,7 +20,7 @@ Applied mathematics engineer. I take AI from R&D to production.
 
 ### Start here
 
-🌐 [Website & free courses](https://sbendimerad.github.io/)
+🌐 [Website & free courses](https://sbendimerad.github.io/) \n
 📄 [Master's thesis: improved multifractal analysis of brain oscillations in MEG](https://github.com/sbendimerad/mfa-internship/blob/main/report/Bendimerad_2025_MSc_thesis_multifractal_MEG.pdf)
 📘 [fMRI analysis with Nilearn](https://sbendimerad.github.io/fmri-firstsecondlevel-glm-nilearn-book/intro.html) · [Multifractal analysis with pymultifracs](https://sbendimerad.github.io/pymultifracs-book/intro.html)
 ✍️ [Articles on Towards Data Science](https://towardsdatascience.com/author/sabrine.bendimerad1/)
